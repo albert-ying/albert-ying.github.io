@@ -1,0 +1,1 @@
+Redirects for addresses under albert-ying.github.io. RawSci-Bench moved to https://kejunying-lab.github.io/RawSci-Bench/ and the lab site lives at https://lab.kejunying.com/. Every other path goes to https://kejunying.com/.

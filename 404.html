@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Moved</title>
+<script>
+(function () {
+  var p = location.pathname, s = location.search + location.hash;
+  var moved = [
+    [/^\/rawsci-bench(\/|$)/i, "https://kejunying-lab.github.io/RawSci-Bench/"],
+    [/^\/yinglab(\/|$)/i, "https://lab.kejunying.com/"]
+  ];
+  for (var i = 0; i < moved.length; i++) {
+    var m = p.match(moved[i][0]);
+    if (m) { location.replace(moved[i][1] + p.slice(m[0].length) + s); return; }
+  }
+  location.replace("https://kejunying.com/");
+})();
+</script>
+</head>
+<body>
+<p>This page has moved. <a href="https://kejunying.com/">kejunying.com</a></p>
+</body>
+</html>
